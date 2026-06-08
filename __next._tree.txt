@@ -1,0 +1,10 @@
+:HL["/propozice-peperone-next/_next/static/chunks/0rjbdlcc.~-ys.css","style"]
+:HL["/propozice-peperone-next/assets/img_01.jpg","image"]
+:HL["/propozice-peperone-next/assets/img_02.jpg","image"]
+:HL["/propozice-peperone-next/assets/img_04.jpg","image"]
+:HL["/propozice-peperone-next/assets/img_06.jpg","image"]
+:HL["/propozice-peperone-next/assets/img_08.jpg","image"]
+:HL["/propozice-peperone-next/assets/img_10.jpg","image"]
+:HL["/propozice-peperone-next/assets/img_11.jpg","image"]
+:HL["/propozice-peperone-next/assets/img_07.jpg","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"-v84DIXSTKuLLv2IWFvWa"}

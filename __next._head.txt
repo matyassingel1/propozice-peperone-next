@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[3728,["/propozice-peperone-next/_next/static/chunks/02908l0ekthda.js","/propozice-peperone-next/_next/static/chunks/0j-b7gvs7vlit.js"],"ViewportBoundary"]
+3:I[3728,["/propozice-peperone-next/_next/static/chunks/02908l0ekthda.js","/propozice-peperone-next/_next/static/chunks/0j-b7gvs7vlit.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Peperone — Pizzeria & Ristorante · neapolská pizza z dřevěné pece · Náměšť nad Oslavou"}],["$","meta","1",{"name":"description","content":"Pravá neapolská pizza z dřevěné pece, burgery a italská kuchyně v Náměšti nad Oslavou. Děláme to srdcem už od roku 2005. Rozvoz, vyzvednutí, rezervace i catering. Pizza měsíce Acciuga, burger měsíce Chorizo."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"-v84DIXSTKuLLv2IWFvWa"}
